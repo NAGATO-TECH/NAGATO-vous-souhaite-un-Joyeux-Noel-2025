@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merry Christmas 2025</title>
+    <link rel="shortcut icon" href="nascom_noel.png" type="image/x-icon">
+
+
+    <style>
+
+        /*ICI C'EST LE CODE  CSSPOUR LA  NEIGE*/
+        
+.container .circle::after {
+  /*content: "¡Feliz navidad!";*/
+  position: absolute;
+  inset: -125px -200px;
+  justify-content: center;
+  font-family: "Dancing Script", cursive;
+  display: flex;
+  align-items: flex-end;
+  font-size: 90px;
+  font-weight: 700;
+  color: #fff;
+}
+.container .snow {
+  position: relative;
+  display: flex;
+}
+.container .snow span {
+  position: relative;
+  min-width: 5px;
+  height: 5px;
+  background-color: #fff;
+  border-radius: 50%;
+  margin: 0 1vw;
+  box-shadow: -100px 20px 5px #fff, 100px 20px 10px #fff;
+  -webkit-animation: animateSnow 15s linear infinite;
+          animation: animateSnow 15s linear infinite;
+  -webkit-animation-duration: calc(75s / var(--i));
+          animation-duration: calc(75s / var(--i));
+}
+.container .snow span:nth-child(even) {
+  min-width: 10px;
+  height: 10px;
+}
+/**/
+        body {
+            background-color: #151522;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            width: 100%;
+            min-height: 100vh;
+        }
+
+        button {
+            cursor: pointer;
+            position: relative;
+            width: 250px;
+            height: 250px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: none;
+            border: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        button div {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            background: white;
+            border-radius: 100%;
+            filter: blur(150px);
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+            animation: mystery-box-animation 3s infinite ease-in-out;
+        }
+
+        @keyframes mystery-box-animation {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-50px);
+                opacity: 30%;
+            }
+        }
+
+        .instruction-text {
+            color: white;
+            font-size: 18px;
+            margin-top: 3cm; /* Distance de 3 cm sous l'image */
+            text-align: center;
+            text-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .transition-background {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            min-height: 100vh;
+            background-color: transparent;
+            transition: 0.5s;
+            background-color: #151522;
+            opacity: 0;
+            z-index: -10;
+        }
+
+        .close {
+            opacity: 1;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <button id="box">
+            <div></div>
+            <!--ici c'est pour inserer l'image qui du cadeau-->
+            <img src="mystery-box.png" alt="Cadeau de Noël">
+        </button>
+        <div class="instruction-text"> Click to open the Christmas gift from  THE TONGWA FAMILY</div>
+    </div>
+
+    <div id="transition" class="transition-background"></div>
+
+    <script>
+        document.getElementById('box').addEventListener('click', function () {
+            document.getElementById('transition').classList.add('close');
+            setTimeout(() => {
+                window.location.href = 'sapin_Noël/dessin_sapin_Noël.html';
+            }, 500);
+        });
+    </script>
+</body>
+</html>
+</body>
+
+</html>
